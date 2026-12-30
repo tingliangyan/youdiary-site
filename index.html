@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>优记 YouDiary — 把一天按地点写成日记</title>
+  <meta name="description" content="优记 YouDiary 是一本不用打卡的私密日记。它安静地把你一天的停留排成时间线，你只需要在每段停留里写一句。">
+  <style>
+    :root { color-scheme: light dark; --bg:#fffaf3; --card:#fff; --text:#22252c; --muted:#7b808c; --accent:#ff6b57; --blue:#2f8cff; --border:rgba(34,37,44,.09); }
+    @media (prefers-color-scheme: dark) { :root { --bg:#15141a; --card:#232230; --text:#f6f3ec; --muted:#a7a7b4; --accent:#ff8172; --blue:#6fb2ff; --border:rgba(246,243,236,.1); } }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","PingFang SC",sans-serif; background:var(--bg); color:var(--text); line-height:1.75; }
+    main { max-width:760px; margin:0 auto; padding:44px 22px 56px; }
+    .hero { text-align:center; }
+    .icon { width:104px; height:104px; border-radius:24px; box-shadow:0 16px 36px rgba(255,107,87,.22); }
+    h1 { font-size:34px; margin:18px 0 4px; letter-spacing:-.5px; }
+    .en { color:var(--accent); font-weight:600; margin-left:6px; }
+    .tagline { color:var(--muted); margin:0 0 28px; }
+    .features { display:grid; gap:14px; margin:30px 0; }
+    .feature { background:var(--card); border:1px solid var(--border); border-radius:20px; padding:20px 22px; }
+    .feature h2 { font-size:17px; margin:0 0 4px; }
+    .feature p { margin:0; color:var(--muted); font-size:15px; }
+    .links { display:flex; gap:12px; justify-content:center; flex-wrap:wrap; margin-top:24px; }
+    .links a { display:inline-block; padding:11px 20px; border-radius:999px; text-decoration:none; font-weight:600; background:var(--accent); color:#fff; }
+    .links a.ghost { background:transparent; color:var(--text); border:1px solid var(--border); }
+    footer { text-align:center; color:var(--muted); font-size:13px; margin-top:36px; }
+  </style>
+</head>
+<body>
+  <main>
+    <section class="hero">
+      <img class="icon" src="./icon.png" alt="优记 YouDiary 图标">
+      <h1>优记<span class="en">YouDiary</span></h1>
+      <p class="tagline">记录你自己 · You write it</p>
+    </section>
+
+    <section class="features">
+      <div class="feature">
+        <h2>一天，按地点自然排好</h2>
+        <p>到达与离开，安静地整理成今天的时间线。不用打卡，也不催你坚持。</p>
+      </div>
+      <div class="feature">
+        <h2>写一句，就记下了</h2>
+        <p>文字是主角。地点、时间和标签只是浅浅的陪伴，颜色和字体都由你决定。</p>
+      </div>
+      <div class="feature">
+        <h2>回望，把日子叠在一起看</h2>
+        <p>月历里一眼看到哪天写过，左右滑动翻看前后一天。</p>
+      </div>
+      <div class="feature">
+        <h2>写下的，只属于你</h2>
+        <p>没有服务器、没有广告、没有追踪。文字和位置只留在你的手机与自己的 iCloud 里。</p>
+      </div>
+    </section>
+
+    <div class="links">
+      <a href="./privacy.html">隐私政策</a>
+      <a class="ghost" href="./support.html">技术支持</a>
+    </div>
+
+    <footer>© 2026 YouDiary · <a href="mailto:next_iosapp_feedback@hotmail.com">next_iosapp_feedback@hotmail.com</a></footer>
+  </main>
+</body>
+</html>
